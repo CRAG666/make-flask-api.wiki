@@ -14,10 +14,10 @@ Just enter the project folder start the virtual environment and run run.py
 ### Endpoints
 #### The endpoints you can use for this example:
 * GET localhost:5000/example/ -> returns all records
-* GET localhost:5000/example/<id> -> returns a record passed by id
+* GET localhost:5000/example/\<id> -> returns a record passed by id
 * GET localhost:5000/example/?page=<num_page>&size=<records_per_page> -> page all records
 * POST localhost:5000/example/ -> create new record
 * PUT localhost:5000/example/\<id> -> update record for id
-* DELETE localhost:5000/example/<id> -> delete record for id
+* DELETE localhost:5000/example/\<id> -> delete record for id
 
 
