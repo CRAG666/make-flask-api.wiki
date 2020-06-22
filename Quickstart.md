@@ -11,8 +11,8 @@ The created project does not yet have a virtual environment; use the one of your
 Just enter the project folder start the virtual environment and run run.py
 ![create project indep](https://i.ibb.co/MsM1xm3/Screen-Capture-select-area-20200621211036.png)
 
-## Endpoints
-### The endpoints you can use for this example:
+### Endpoints
+#### The endpoints you can use for this example:
 * GET localhost:5000/example/ -> returns all records
 * GET localhost:5000/example/<id> -> returns a record passed by id
 * GET localhost:5000/example/?page=<num_page>&size=<records_per_page> -> page all records
