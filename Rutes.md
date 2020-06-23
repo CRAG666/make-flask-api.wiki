@@ -57,3 +57,13 @@ If you pay attention to api_template.py, you will notice that some methods are d
 ![img](https://i.ibb.co/HV50vqc/Screen-Capture-select-area-20200622200635.png)
 
 If you don't need token security just remove or comment out the decorator in api_template.py methods.
+
+## Create custom routes
+
+The routes are created the same as always, but additionally you can use the decorators that are in the project (token_required and validate_json).
+
+### Example
+
+![img](https://i.ibb.co/xmq61T9/Screen-Capture-select-area-20200622203907.png)
+
+At this point it is not necessary to explain token_required, but if you validate_json. validate_json receives a [marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/) schema as a parameter, with the schema we validate the client's data entry (read [Models and schemas](https://github.com/CRAG666/make-flask-api/wiki/Models-and-Schemas))
