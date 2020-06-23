@@ -49,3 +49,9 @@ In this line the password hash match is validated the compare_pasword method is 
 ![img](https://i.ibb.co/C2cVn1x/Screen-Capture-select-area-20200622194413.png)
 
 ![img](https://i.ibb.co/XzSpmCx/Screen-Capture-select-area-20200622194850.png)
+
+Modify what you think is convenient to obtain the token.
+
+If you pay attention you will notice that some methods are decorated by @token_required, this is to allow access only to requests that pass the correct token in the header with the x-access-token key. If you want to see how this is done, go to the helpers folder and open the file validations.py, the token_required function is the decorator, modify it according to your needs.
+
+![img](https://i.ibb.co/HV50vqc/Screen-Capture-select-area-20200622200635.png)
