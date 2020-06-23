@@ -29,6 +29,12 @@ From the noun, create_routes will create basic api endpoints. Uses the model for
 
 Note: \<noun> is replaced by the string passed to create_routes
 
+## Route registration in the context of the application
+
+Register the [blueprint](https://flask.palletsprojects.com/en/1.1.x/blueprints/) in server.py
+
+![register](https://i.ibb.co/j5xnZBp/Screen-Capture-select-area-20200623142102.png)
+
 # Security
 By default, security is enabled for all endpoints created with create_routes. The security is given by [jwt](https://pyjwt.readthedocs.io/en/latest/), if you want to create a login to get the token, just pass as last true parameter in the create_routes function, please note that the model passed to the function must include name and password as fields.
 
@@ -71,3 +77,11 @@ At this point it is not necessary to explain token_required, but if you validate
 If you want to see or modify the operation of validate_json, you can find it in the helpers folder in the file validations.py
 
 ![img](https://i.ibb.co/G0bfFxL/Screen-Capture-select-area-20200622205409.png)
+
+Import the blueprint from the file where I create the endpoints
+
+![impors](https://i.ibb.co/CKvJzTz/Screen-Capture-select-area-20200623142006.png)
+
+register the blueprint(read about it)
+
+![register](https://i.ibb.co/9sGbb4r/Screen-Capture-select-area-20200623142025.png)
