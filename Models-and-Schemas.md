@@ -120,5 +120,7 @@ The delete method returns true if the data was successfully deleted
 
 ![mthdelete](https://i.ibb.co/Tkkgj3k/Screen-Capture-select-area-20200623135033.png)
 
+Note: You may want to validate the json, this is covered in the [Routes](https://github.com/CRAG666/make-flask-api/wiki/Rutes) chapter. For data serialization use marshmallow.
+
 
 
