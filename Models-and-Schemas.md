@@ -46,9 +46,9 @@ The changes method will serve to insert data in json format both to create a new
 ![other](https://i.ibb.co/Dw1850V/Screen-Capture-select-area-20200621225658.png)
 
 ## Standard Class
-The Standard class is found in the file __int__.py
+The Standard class is found in the file \__int__.py
 
-![Standard](https://i.ibb.co/Cz4W999/Screen-Capture-select-area-20200623121131.png)
+![Standard](https://i.ibb.co/HPyTfLb/Screen-Capture-select-area-20200623135814.png)
 
 The class helps us to save, update or delete data, all the models created must inherit from it for its correct operation, below it is shown how to use it in different contexts.
 
