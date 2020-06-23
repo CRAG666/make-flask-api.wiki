@@ -3,12 +3,27 @@ The models and schemas are stored in the models folder
 
 ![](https://i.ibb.co/F5V4trp/Screen-Capture-select-area-20200622175810.png)
 
-Models are made with [sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)(read for more info), the only change from sqlalchemy models is to create a method:
-* changes
+Models are made with [sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)(read for more info), there are only two change in sqlalchemy models. They are inheriting from Standard and creating a method called changes:
+* changes method
+* inherit from standard
 
 ## The models would look like this:
 
 ![model](https://i.ibb.co/WfwRznv/Screen-Capture-select-area-20200621222326.png)
+
+## Structure
+
+En esta linea se importa db(instancia de [sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)), ma(instancia de [marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/)) y Standard(Class)  
+
+![imports](https://i.ibb.co/gZf5Vmp/Screen-Capture-select-area-20200623122005.png)
+
+Model class must inherit from db.Model(read about [sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)) and Standard
+
+![Modelclas](https://i.ibb.co/g9ZM78D/Screen-Capture-select-area-20200623122925.png)
+
+Create fields ([sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/))
+
+![Fields](https://i.ibb.co/TTcKZwp/Screen-Capture-select-area-20200623123652.png)
 
 The changes method receives a json as a parameter:
 
@@ -29,6 +44,13 @@ The changes method will serve to insert data in json format both to create a new
 ### Another model example
 
 ![other](https://i.ibb.co/Dw1850V/Screen-Capture-select-area-20200621225658.png)
+
+## Standard Class
+The Standard class is found in the file __int__.py
+
+![Standard](https://i.ibb.co/Cz4W999/Screen-Capture-select-area-20200623121131.png)
+
+The class helps us to save, update or delete data, all the models created must inherit from it for its correct operation, below it is shown how to use it in different contexts.
 
 # Schemas
 
@@ -62,3 +84,10 @@ This process will do for each model you create!
 In this example we have 5 models, which are inherited in classes inside database_init.py
 
 ![5 class](https://i.ibb.co/9phBM41/Screen-Capture-select-area-20200622181557.png)
+
+#Save, update and delete data
+Use in any url context, the examples use the model shown above, but you can use it with any model that follows the structure already stated
+## Save
+
+![Save](https://i.ibb.co/ZTvrV72/Screen-Capture-select-area-20200623125933.png)
+
