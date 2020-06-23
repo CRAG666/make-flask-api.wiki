@@ -45,6 +45,7 @@ To change the default login fields, open the file api_template.py. Find the meth
 Change all the lines where it says name and password and replace with the fields of your choice.
 
 In this line the password hash match is validated the compare_pasword method is defined in the model.
+
 ![img](https://i.ibb.co/C2cVn1x/Screen-Capture-select-area-20200622194413.png)
 
 ![img](https://i.ibb.co/XzSpmCx/Screen-Capture-select-area-20200622194850.png)
