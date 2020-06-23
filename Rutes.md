@@ -19,4 +19,32 @@ From create_routesStandars.py we import create_routes, this function receives as
 
 From the noun, create_routes will create basic api endpoints. Uses the model for CRUD processes and the schema for data validation and serialization.
 
+### The created endpoints are as follows
+* GET localhost:5000/\<noun>/ -> returns all records
+* GET localhost:5000/\<noun>/\<id> -> returns a record passed by id
+* GET localhost:5000/\<noun>/?page=<num_page>&size=<records_per_page> -> page all records
+* POST localhost:5000/\<noun>/ -> create new record
+* PUT localhost:5000/\<noun>/\<id> -> update record for id
+* DELETE localhost:5000/\<noun>/\<id> -> delete record for id
 
+Note: \<noun> is replaced by the string passed to create_routes
+
+# Security
+By default, security is enabled for all endpoints created with create_routes. The security is given by [jwt](https://pyjwt.readthedocs.io/en/latest/), if you want to create a login to get the token, just pass as last true parameter in the create_routes function, please note that the model passed to the function must include name and password as fields.
+
+![login](https://i.ibb.co/YBhfjNJ/Screen-Capture-select-area-20200622192155.png)
+
+The function creates an extra point.
+* POST localhost:5000/\<noun>/login -> get token
+
+## Change fields to login
+To change the default login fields, open the file api_template.py. Find the method called post.
+### The method looks like this
+![post](https://i.ibb.co/HT30Qbt/Screen-Capture-select-area-20200622193143.png)
+
+Change all the lines where it says name and password and replace with the fields of your choice.
+
+In this line the password hash match is validated the compare_pasword method is defined in the model.
+![img](https://i.ibb.co/C2cVn1x/Screen-Capture-select-area-20200622194413.png)
+
+![img](https://i.ibb.co/XzSpmCx/Screen-Capture-select-area-20200622194850.png)
