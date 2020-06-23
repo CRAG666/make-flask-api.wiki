@@ -12,8 +12,8 @@ Models are made with [sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/e
 ![model](https://i.ibb.co/WfwRznv/Screen-Capture-select-area-20200621222326.png)
 
 ## Structure
-
-En esta linea se importa db(instancia de [sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)), ma(instancia de [marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/)) y Standard(Class)  
+  
+In this line db ([sqlalchemy](https://flask-sqlalchemy.palletsprojects.com/en/2.x/) instance), ma ([marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/) instance) and Standard (Class) are imported
 
 ![imports](https://i.ibb.co/gZf5Vmp/Screen-Capture-select-area-20200623122005.png)
 
