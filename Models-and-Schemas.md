@@ -92,3 +92,33 @@ Use in any url context, the examples use the model shown above, but you can use 
 
 ![Save](https://i.ibb.co/ZTvrV72/Screen-Capture-select-area-20200623125933.png)
 
+An object is created from the model, the model is passed as a parameter a json with all the data expected by the model
+
+![ins](https://i.ibb.co/8bpX6YJ/Screen-Capture-select-area-20200623130634.png)
+
+The save method returns true if the data was successfully saved
+
+![save](https://i.ibb.co/qmrvxn7/Screen-Capture-select-area-20200623131222.png)
+
+## Update
+
+![update](https://i.ibb.co/Csrrmj2/Screen-Capture-select-area-20200623135151.png)
+
+the changes method receives as a parameter a json with the new values ​​for the register(put method)
+
+![changes](https://i.ibb.co/sKP8cbd/Screen-Capture-select-area-20200623132906.png)
+
+Save the changes (the save method is already explained in the previous chapter)
+
+![save](https://i.ibb.co/9gJFgJH/Screen-Capture-select-area-20200623132933.png)
+
+## Delete
+
+![delete](https://i.ibb.co/S0HjRRk/Screen-Capture-select-area-20200623135002.png)
+
+The delete method returns true if the data was successfully deleted
+
+![mthdelete](https://i.ibb.co/Tkkgj3k/Screen-Capture-select-area-20200623135033.png)
+
+
+
