@@ -68,7 +68,7 @@ Modify what you think is convenient to obtain the token.
 
 If you pay attention to api_template.py, you will notice that some methods are decorated by @token_required, this is to allow access only to requests that pass the correct token in the header with the x-access-token key. If you want to see how this is done go to the helpers folder and open the file validations.py, the token_required function is the decorator, please modify it as your need.
 
-![img](https://i.ibb.co/HV50vqc/Screen-Capture-select-area-20200622200635.png)
+![img](https://i.ibb.co/LP1CT5V/Screen-Capture-select-area-20200625185611.png)
 
 If you don't need token security just remove or comment out the decorator in api_template.py methods.
 
