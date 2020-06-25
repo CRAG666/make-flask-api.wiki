@@ -78,7 +78,7 @@ The routes are created the same as always, but additionally you can use the deco
 
 ### Example
 
-![img](https://i.ibb.co/xmq61T9/Screen-Capture-select-area-20200622203907.png)
+![img](https://i.ibb.co/4g5bGjY/Screen-Capture-select-area-20200625185237.png)
 
 At this point it is not necessary to explain token_required, but if you validate_json. validate_json receives a [marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/) schema as a parameter, with the schema we validate the client's data entry (read [Models and schemas](https://github.com/CRAG666/make-flask-api/wiki/Models-and-Schemas))
 
